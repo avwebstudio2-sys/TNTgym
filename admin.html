@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin panel — TNT GYM Bihać</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0d0c0b">
+  <link rel="icon" href="assets/img/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/admin.css?v=6">
+</head>
+<body>
+
+  <!-- Prijava (demo) -->
+  <section class="login" id="login" aria-labelledby="login-h">
+    <form class="login__card" id="loginForm">
+      <img src="assets/img/logo.jpg" alt="" width="72" height="72">
+      <h1 id="login-h">TNT GYM admin</h1>
+      <p class="muted">Demo verzija. Upiši bilo koje korisničko ime, lozinka nije potrebna.</p>
+      <label for="l-user">Korisničko ime</label>
+      <input id="l-user" name="user" type="text" value="recepcija" autocomplete="username" required>
+      <button class="btn" type="submit">Uđi u panel</button>
+      <a class="back" href="index.html">← Nazad na stranicu</a>
+    </form>
+  </section>
+
+  <div class="app" id="app" hidden>
+    <aside class="side">
+      <a class="side__brand" href="index.html" title="Otvori stranicu">
+        <img src="assets/img/logo.jpg" alt="" width="36" height="36"><span>TNT GYM</span>
+      </a>
+      <nav class="side__nav" aria-label="Admin navigacija">
+        <button type="button" class="is-active" data-view="pregled">Pregled</button>
+        <button type="button" data-view="clanovi">Članovi</button>
+        <button type="button" data-view="poruke">Poruke <span class="badge" data-unread hidden>0</span></button>
+        <button type="button" data-view="postavke">Cijene i radno vrijeme</button>
+      </nav>
+      <div class="side__foot">
+        <p class="muted small">Prijavljen: <strong data-user>recepcija</strong></p>
+        <a class="small" href="index.html" target="_blank" rel="noopener">Otvori stranicu ↗</a>
+        <button type="button" class="small linkbtn" id="logout">Odjava</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <p class="demo-note">Demo: podaci su primjer i čuvaju se samo u ovom browseru.</p>
+
+      <!-- PREGLED -->
+      <section class="view is-active" data-view="pregled" aria-labelledby="v-pregled">
+        <header class="view__head">
+          <h2 id="v-pregled">Pregled</h2>
+          <p class="muted" data-today></p>
+        </header>
+
+        <div class="kpis">
+          <div class="kpi"><p class="kpi__label">Aktivni članovi</p><p class="kpi__num" data-kpi="active">0</p></div>
+          <div class="kpi"><p class="kpi__label">Ističe u narednih 7 dana</p><p class="kpi__num" data-kpi="expiring">0</p></div>
+          <div class="kpi"><p class="kpi__label">Dnevni termini danas</p><p class="kpi__num" data-kpi="visits">0</p></div>
+          <div class="kpi kpi--accent"><p class="kpi__label">Prihod, zadnjih 30 dana</p><p class="kpi__num"><span data-kpi="revenue">0</span> KM</p></div>
+        </div>
+
+        <div class="grid2">
+          <div class="panel">
+            <div class="panel__head">
+              <h3>Dnevni termini danas</h3>
+              <button type="button" class="btn btn--sm" id="addVisit">+ Dnevni termin</button>
+            </div>
+            <ul class="list" data-visits></ul>
+            <p class="empty" data-visits-empty>Još nema dnevnih termina danas.</p>
+          </div>
+          <div class="panel">
+            <div class="panel__head"><h3>Članarine pred istekom</h3></div>
+            <ul class="list" data-expiring></ul>
+            <p class="empty" data-expiring-empty>Nijedna članarina ne ističe ove sedmice.</p>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel__head"><h3>Članovi po paketu</h3></div>
+          <div class="bars" data-bars></div>
+        </div>
+      </section>
+
+      <!-- ČLANOVI -->
+      <section class="view" data-view="clanovi" aria-labelledby="v-clanovi">
+        <header class="view__head">
+          <h2 id="v-clanovi">Članovi</h2>
+          <input class="search" type="search" placeholder="Traži po imenu" aria-label="Traži članove" id="search">
+        </header>
+
+        <form class="panel addform" id="addMember">
+          <h3>Novi član</h3>
+          <label class="sr" for="m-name">Ime i prezime</label>
+          <input id="m-name" type="text" placeholder="Ime i prezime" required>
+          <label class="sr" for="m-plan">Paket</label>
+          <select id="m-plan">
+            <option value="monthly">Mjesečna</option>
+            <option value="cardio">Mjesečna + kardio</option>
+          </select>
+          <label class="sr" for="m-start">Početak</label>
+          <input id="m-start" type="date" required>
+          <button class="btn" type="submit">Dodaj člana</button>
+        </form>
+
+        <div class="panel panel--flush">
+          <table class="table">
+            <thead>
+              <tr><th scope="col">Ime</th><th scope="col">Paket</th><th scope="col">Početak</th><th scope="col">Ističe</th><th scope="col">Status</th><th scope="col"><span class="sr">Akcije</span></th></tr>
+            </thead>
+            <tbody data-members></tbody>
+          </table>
+          <p class="empty" data-members-empty hidden>Nema članova za tu pretragu.</p>
+        </div>
+      </section>
+
+      <!-- PORUKE -->
+      <section class="view" data-view="poruke" aria-labelledby="v-poruke">
+        <header class="view__head">
+          <h2 id="v-poruke">Poruke s kontakt forme</h2>
+          <p class="muted">Pošalji poruku preko forme na stranici i pojavit će se ovdje.</p>
+        </header>
+        <ul class="msgs" data-msgs></ul>
+        <p class="empty panel" data-msgs-empty>Nema poruka. Probaj poslati jednu s <a href="index.html#kontakt" target="_blank" rel="noopener">kontakt forme</a>.</p>
+      </section>
+
+      <!-- POSTAVKE -->
+      <section class="view" data-view="postavke" aria-labelledby="v-postavke">
+        <header class="view__head">
+          <h2 id="v-postavke">Cijene i radno vrijeme</h2>
+          <p class="muted">Sačuvane promjene odmah se vide na stranici.</p>
+        </header>
+        <form class="settings" id="settings">
+          <fieldset class="panel">
+            <legend>Cjenovnik (KM)</legend>
+            <div class="fields3">
+              <label>Mjesečna<input type="number" min="0" step="1" name="monthly"></label>
+              <label>Mjesečna + kardio<input type="number" min="0" step="1" name="cardio"></label>
+              <label>Dnevni termin<input type="number" min="0" step="1" name="daily"></label>
+            </div>
+          </fieldset>
+          <fieldset class="panel">
+            <legend>Radno vrijeme</legend>
+            <div class="fields4">
+              <label>Pon–Sub od<input type="time" name="weekOpen"></label>
+              <label>Pon–Sub do<input type="time" name="weekClose"></label>
+              <label>Nedjelja od<input type="time" name="sunOpen"></label>
+              <label>Nedjelja do<input type="time" name="sunClose"></label>
+            </div>
+          </fieldset>
+          <fieldset class="panel">
+            <legend>Obavijest na stranici</legend>
+            <label class="full">Tekst obavijesti (ostavi prazno da se ne prikazuje)
+              <textarea name="notice" rows="2" placeholder="npr. Za Novu godinu radimo od 10:00 do 16:00."></textarea>
+            </label>
+          </fieldset>
+          <div class="settings__actions">
+            <button class="btn" type="submit">Sačuvaj promjene</button>
+            <button class="btn btn--ghost" type="button" id="resetAll">Vrati demo podatke</button>
+            <p class="saved" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <div class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="js/store.js?v=6"></script>
+  <script src="js/admin.js?v=6"></script>
+</body>
+</html>

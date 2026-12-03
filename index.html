@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TNT GYM Bihać — fitness klub na Jablanskoj 185</title>
+  <meta name="description" content="TNT GYM, fitness klub u Bihaću na dva sprata. Mjesečna članarina 40 KM, s kardio opremom 45 KM, dnevni termin 5 KM. Pon–Sub 08–22, Ned 09–21.">
+  <meta name="theme-color" content="#0d0c0b">
+
+  <!-- Preview linka (WhatsApp, Instagram, Facebook, Viber, Messenger, X).
+       VAŽNO: kad stranica dobije pravu adresu, zamijeni https://example.com pravom domenom teretane
+       u og:url, og:image i twitter:image (ove mreže traže punu adresu slike). -->
+  <link rel="canonical" href="https://example.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TNT GYM Bihać">
+  <meta property="og:locale" content="bs_BA">
+  <meta property="og:url" content="https://example.com/">
+  <meta property="og:title" content="TNT GYM Bihać — fitness klub na Jablanskoj 185">
+  <meta property="og:description" content="Fitness klub na dva sprata u Bihaću. Mjesečna članarina 40 KM, s kardiom 45 KM, dnevni termin 5 KM. Otvoreno svaki dan.">
+  <meta property="og:image" content="https://example.com/assets/og-image.jpg">
+  <meta property="og:image:secure_url" content="https://example.com/assets/og-image.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Početna stranica TNT GYM Bihać: veliki natpis TNT GYM iznad fotografije teretane">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="TNT GYM Bihać — fitness klub na Jablanskoj 185">
+  <meta name="twitter:description" content="Fitness klub na dva sprata u Bihaću. Članarina od 40 KM, otvoreno svaki dan.">
+  <meta name="twitter:image" content="https://example.com/assets/og-image.jpg">
+  <link rel="apple-touch-icon" href="assets/img/logo.jpg">
+  <link rel="icon" href="assets/img/logo.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/img/logo.webp">
+  <link rel="stylesheet" href="css/style.css?v=6">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <!-- Loader: logo se "puni" odozdo dok se stranica učitava, pa sleti u navigaciju -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__logo">
+      <img class="loader__base" src="assets/img/logo.webp" alt="" width="640" height="640">
+      <img class="loader__fill" src="assets/img/logo.webp" alt="" width="640" height="640">
+    </div>
+    <p class="loader__corner loader__corner--l">Fitness klub, Bihać</p>
+    <p class="loader__corner loader__corner--r"><span class="loader__num">0</span>%</p>
+  </div>
+
+  <div class="notice" role="status" hidden><p class="notice__text"></p><button class="notice__close" type="button">Zatvori</button></div>
+
+  <header class="nav">
+    <nav class="nav__inner" aria-label="Glavna navigacija">
+      <ul class="nav__links">
+        <li><a href="#prostor">Prostor</a></li>
+        <li><a href="#clanarina">Članarina</a></li>
+        <li><a href="#trener">Trener</a></li>
+        <li><a href="#kontakt">Kontakt</a></li>
+      </ul>
+      <a class="nav__brand" href="#top" aria-label="TNT GYM, na vrh stranice">
+        <img src="assets/img/logo-nav.png" alt="" width="40" height="40">
+        <span>TNT GYM</span>
+      </a>
+      <div class="nav__end">
+        <span class="nav__status" data-status>Otvoreno</span>
+        <a class="btn btn--sm" href="#kontakt" data-plan="monthly">Postani član</a>
+        <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu">Meni</button>
+      </div>
+    </nav>
+    <div class="menu" id="menu" hidden>
+      <a href="#prostor">Prostor</a>
+      <a href="#clanarina">Članarina</a>
+      <a href="#trener">Trener</a>
+      <a href="#kontakt">Kontakt</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero__head">
+        <h1 class="hero__title"><span class="hero__name">TNT GYM</span><span class="sr"> — fitness klub u Bihaću</span></h1>
+        <p class="hero__sub">Fitness klub na dva sprata, Jablanska 185 u Bihaću. Mjesečna članarina 40&nbsp;KM, otvoreno svaki dan.</p>
+      </div>
+
+      <div class="stairs">
+        <a class="band" href="#kontakt" style="--i:0"><span class="tab">Kontakt</span></a>
+        <a class="band" href="#trener" style="--i:1"><span class="tab">Trener</span></a>
+        <a class="band" href="#clanarina" style="--i:2"><span class="tab">Članarina</span></a>
+        <a class="band" href="#oprema" style="--i:3"><span class="tab">Oprema</span></a>
+        <div class="band band--front" style="--i:4">
+          <span class="tab tab--front">Prostor</span>
+          <div class="band__media">
+            <img src="assets/img/gore-hol.jpg" alt="Gornji sprat TNT GYM-a: dugi hol pun sprava s pločama pod kosim plafonom" width="1170" height="665" fetchpriority="high">
+          </div>
+          <a class="btn band__btn" href="#clanarina">Izračunaj članarinu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- UVOD -->
+    <section class="intro" aria-labelledby="intro-h">
+      <h2 class="sr" id="intro-h">Kako izgleda dolazak u TNT GYM</h2>
+      <p class="intro__text">
+        Dva sprata opreme na Jablanskoj:
+        <span class="thumb"><img src="assets/img/dole-zid.jpg" alt="" width="1440" height="958" loading="lazy"></span>
+        kardio i bučice dole,
+        <span class="thumb"><img src="assets/img/gore-potisak.jpg" alt="" width="1440" height="831" loading="lazy"></span>
+        sprave s pločama i
+        <span class="thumb"><img src="assets/img/gore-toranj.jpg" alt="" width="1440" height="833" loading="lazy"></span>
+        kablovi gore.
+      </p>
+    </section>
+
+    <!-- PROSTOR: indeks s pregledom -->
+    <section class="space" id="prostor" aria-labelledby="prostor-h">
+      <div class="space__text">
+        <h2 class="h-sec" id="prostor-h">Dva sprata, jedna teretana</h2>
+        <p class="space__lead">Crni zidovi, hrastov pod i dnevno svjetlo kroz žaluzine. <span class="hint-desk">Pređi preko reda da vidiš prostor.</span><span class="hint-touch">Prošetaj kroz oba sprata.</span></p>
+        <ul class="index" role="list">
+          <li class="index__row is-active" data-img="assets/img/dole-zid.jpg" data-cap="Donji sprat, zid s logom TNT GYM-a">
+            <button type="button"><span class="index__name">Donji sprat</span><span class="index__meta">kardio, bučice, girje</span></button>
+            <img class="index__inline" src="assets/img/dole-zid.jpg" alt="" width="1440" height="958" loading="lazy">
+          </li>
+          <li class="index__row" data-img="assets/img/dole-bucice.jpg" data-cap="Kardio sprave i stalak s bučicama">
+            <button type="button"><span class="index__name">Kardio i bučice</span><span class="index__meta">trake, bicikla, bučice</span></button>
+            <img class="index__inline" src="assets/img/dole-bucice.jpg" alt="" width="1440" height="958" loading="lazy">
+          </li>
+          <li class="index__row" data-img="assets/img/gore-cybex.jpg" data-cap="Gornji sprat, Cybex i sprave s pločama">
+            <button type="button"><span class="index__name">Gornji sprat</span><span class="index__meta">sprave s pločama i kablovi</span></button>
+            <img class="index__inline" src="assets/img/gore-cybex.jpg" alt="" width="1170" height="778" loading="lazy">
+          </li>
+          <li class="index__row" data-img="assets/img/gore-sprave.jpg" data-cap="Sprave za noge i leđa uz prozor">
+            <button type="button"><span class="index__name">Zona za noge</span><span class="index__meta">hack, iskorak, hip thrust</span></button>
+            <img class="index__inline" src="assets/img/gore-sprave.jpg" alt="" width="1170" height="778" loading="lazy">
+          </li>
+          <li class="index__row" data-img="assets/img/gore-bench.jpg" data-cap="Klupa za potisak i rack">
+            <button type="button"><span class="index__name">Bench i rack</span><span class="index__meta">šipke, ploče, čučanj</span></button>
+            <img class="index__inline" src="assets/img/gore-bench.jpg" alt="" width="1440" height="855" loading="lazy">
+          </li>
+        </ul>
+      </div>
+      <figure class="space__frame">
+        <div class="frame step-mask">
+          <img class="frame__img is-on" src="assets/img/dole-zid.jpg" alt="Donji sprat TNT GYM-a" width="1440" height="958" loading="lazy">
+          <img class="frame__img" alt="" width="1440" height="958" loading="lazy">
+        </div>
+        <figcaption class="frame__cap">Donji sprat, zid s logom TNT GYM-a</figcaption>
+      </figure>
+    </section>
+
+    <!-- ČLANARINA -->
+    <section class="pricing" id="clanarina" aria-labelledby="clanarina-h">
+      <div class="pricing__head">
+        <h2 class="h-sec" id="clanarina-h">Članarina bez sitnih slova</h2>
+        <p class="pricing__lead">Tri cijene, ništa skriveno. Pomjeri klizač i vidi šta ti se više isplati.</p>
+      </div>
+      <div class="pricing__fields">
+        <article class="plan plan--day" aria-labelledby="plan-day">
+          <h3 class="plan__name" id="plan-day">Dnevni termin</h3>
+          <p class="plan__for">Za one u prolazu kroz Bihać ili za prvi trening, bez obaveze.</p>
+
+          <div class="calc">
+            <label class="calc__label" for="visits">Koliko puta mjesečno dolaziš? <output id="visitsOut" for="visits">8</output></label>
+            <input class="calc__range" id="visits" type="range" min="1" max="26" value="8">
+            <p class="calc__result" aria-live="polite"><span data-day-total>40</span>&nbsp;KM dnevnim terminima</p>
+          </div>
+
+          <div class="plan__foot">
+            <p class="plan__price"><span data-price="daily">5</span><small>&nbsp;KM / dan</small></p>
+            <a class="btn btn--dark" href="#kontakt" data-plan="daily">Dođi na trening</a>
+          </div>
+        </article>
+
+        <article class="plan plan--month" aria-labelledby="plan-month">
+          <h3 class="plan__name" id="plan-month">Mjesečna</h3>
+          <p class="plan__for">Za one koji dolaze redovno. Ulaz svaki dan, oba sprata, sve sprave.</p>
+          <label class="switch">
+            <input type="checkbox" id="cardio">
+            <span class="switch__track" aria-hidden="true"><span class="switch__dot"></span></span>
+            <span>S kardio opremom, +<span data-cardio-diff>5</span>&nbsp;KM</span>
+          </label>
+
+          <p class="plan__incl">Uključuje sprave s pločama, kablove, slobodne tegove i funkcionalni kutak. Uz kardio paket koristiš i trake za trčanje i bicikla.</p>
+          <p class="calc__verdict" aria-live="polite" data-verdict>Od 9. dolaska mjesečna je jeftinija.</p>
+
+          <div class="plan__foot">
+            <p class="plan__price"><span data-month-total>40</span><small>&nbsp;KM / mjesec</small></p>
+            <a class="btn btn--dark" href="#kontakt" data-plan="monthly" data-month-btn>Učlani se</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- OPREMA -->
+    <section class="gear" id="oprema" aria-labelledby="oprema-h">
+      <div class="gear__head">
+        <h2 class="h-sec" id="oprema-h">Šta te čeka unutra</h2>
+        <p>Oprema za svaki dio tijela, raspoređena na dva sprata da ne čekaš red.</p>
+      </div>
+      <ul class="tiles" role="list">
+        <li class="tile">
+          <div class="tile__box step-mask f-char"><img src="assets/img/dole-zid.jpg" alt="Trake za trčanje i eliptični trenažeri na donjem spratu" width="1440" height="958" loading="lazy" style="--pos: 45% 50%"></div>
+          <h3 class="tile__name">Kardio</h3>
+          <p class="tile__fact">Trake i bicikla, uz paket od 45 KM.</p>
+        </li>
+        <li class="tile tile--wide">
+          <div class="tile__box step-mask f-oak"><img src="assets/img/gore-potisak.jpg" alt="Sprava za kosi potisak s pločama" width="1440" height="831" loading="lazy"></div>
+          <h3 class="tile__name">Sprave s pločama</h3>
+          <p class="tile__fact">Potisak, veslanje i noge na gornjem spratu.</p>
+        </li>
+        <li class="tile">
+          <div class="tile__box step-mask f-sand"><img src="assets/img/gore-toranj.jpg" alt="Kablovski toranj s dva bloka utega" width="1440" height="833" loading="lazy"></div>
+          <h3 class="tile__name">Kablovi</h3>
+          <p class="tile__fact">Dvostruki toranj za svaki ugao.</p>
+        </li>
+        <li class="tile">
+          <div class="tile__box step-mask f-ember"><img src="assets/img/dole-bucice.jpg" alt="Stalak s bučicama" width="1440" height="958" loading="lazy" style="--pos: 12% 50%"></div>
+          <h3 class="tile__name">Slobodni tegovi</h3>
+          <p class="tile__fact">Bučice, šipke i ploče.</p>
+        </li>
+        <li class="tile">
+          <div class="tile__box step-mask f-oak"><img src="assets/img/gore-kablovi.jpg" alt="Sprava za veslanje i kablovi uz prozor" width="1170" height="856" loading="lazy"></div>
+          <h3 class="tile__name">Leđa</h3>
+          <p class="tile__fact">Veslanje, lat i pulley.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- TRENER -->
+    <section class="coach" id="trener" aria-labelledby="trener-h">
+      <div class="coach__media step-mask">
+        <img src="assets/img/gore-kablovi.jpg" alt="Sprava za veslanje i kablovi uz prozor na gornjem spratu TNT GYM-a" width="1170" height="856" loading="lazy">
+      </div>
+      <div class="coach__text">
+        <h2 class="h-sec" id="trener-h">Trener uz tebe, i online</h2>
+        <p class="coach__lead">Ismet Hodžić vodi personalne treninge u teretani i online coaching za one koji treniraju na daljinu.</p>
+        <ul class="steps-list" role="list">
+          <li>Plan treninga prema tvom cilju i iskustvu</li>
+          <li>Tehnika vježbi uživo, na spravi</li>
+          <li>Praćenje napretka iz sedmice u sedmicu</li>
+          <li>Online: plan i javljanje kad god ti treba</li>
+        </ul>
+        <div class="coach__actions">
+          <a class="btn" href="#kontakt" data-plan="coach">Pitaj za personalni</a>
+          <a class="link" href="https://www.instagram.com/ismet_hodzicc/" target="_blank" rel="noopener">@ismet_hodzicc na Instagramu</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- BROJKE -->
+    <section class="proof" aria-labelledby="proof-h">
+      <ul class="board" role="list">
+        <li class="board__tile board__tile--head"><h2 class="h-sec" id="proof-h">Jablanska 185 u brojkama</h2></li>
+        <li class="board__tile"><p class="board__num"><span data-count="4.7" data-dec="1">4,7</span></p><p class="board__label">ocjena na Googleu</p></li>
+        <li class="board__tile"><p class="board__num"><span data-count="89">89</span></p><p class="board__label">Google recenzija</p></li>
+        <li class="board__tile"><p class="board__num"><span data-count="2">2</span></p><p class="board__label">sprata opreme</p></li>
+        <li class="board__tile"><p class="board__num"><span data-price="monthly">40</span>&nbsp;KM</p><p class="board__label">mjesečna članarina</p></li>
+        <li class="board__tile"><p class="board__num"><span data-count="7">7</span></p><p class="board__label">dana u sedmici</p></li>
+        <li class="board__tile"><p class="board__num"><span data-price="daily">5</span>&nbsp;KM</p><p class="board__label">za jedan trening</p></li>
+      </ul>
+    </section>
+
+    <!-- KONTAKT -->
+    <section class="contact" id="kontakt" aria-labelledby="kontakt-h">
+      <form class="coupon" novalidate>
+        <div class="coupon__left">
+          <h2 class="coupon__title" id="kontakt-h">Dođi na probu</h2>
+          <p>Ostavi ime i broj, javimo se isti dan. Ili samo navrati na Jablansku 185.</p>
+        </div>
+        <div class="coupon__right">
+          <label class="sr" for="f-name">Ime i prezime</label>
+          <input id="f-name" name="name" type="text" placeholder="Ime i prezime" autocomplete="name" required>
+          <label class="sr" for="f-contact">Telefon ili email</label>
+          <input id="f-contact" name="contact" type="text" placeholder="Telefon ili email" autocomplete="tel" required>
+          <label class="sr" for="f-plan">Šta te zanima</label>
+          <select id="f-plan" name="plan">
+            <option value="monthly">Mjesečna članarina, 40 KM</option>
+            <option value="cardio">Mjesečna s kardiom, 45 KM</option>
+            <option value="daily">Dnevni termin, 5 KM</option>
+            <option value="coach">Personalni ili online trening</option>
+          </select>
+          <label class="sr" for="f-msg">Poruka</label>
+          <textarea id="f-msg" name="message" rows="3" placeholder="Poruka (nije obavezno)"></textarea>
+          <button class="coupon__submit" type="submit">Pošalji poruku</button>
+          <p class="coupon__status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+
+      <div class="where">
+        <div class="where__info">
+          <h3 class="where__h">Gdje smo i kad radimo</h3>
+          <p class="where__addr">Jablanska 185<br>77000 Bihać</p>
+          <dl class="hours">
+            <div><dt>Ponedjeljak – Subota</dt><dd data-hours="week">08:00 – 22:00</dd></div>
+            <div><dt>Nedjelja</dt><dd data-hours="sun">09:00 – 21:00</dd></div>
+          </dl>
+          <p class="where__now" data-status-long>Otvoreno sada</p>
+          <a class="link" href="https://www.google.com/maps/dir/?api=1&amp;destination=TNT+GYM+Jablanska+185+Biha%C4%87" target="_blank" rel="noopener">Upute do teretane</a>
+        </div>
+        <div class="map step-mask">
+          <iframe title="TNT GYM na Google mapi, Jablanska 185, Bihać" src="https://maps.google.com/maps?q=TNT%20GYM%2C%20Jablanska%20185%2C%2077000%20Biha%C4%87&amp;z=16&amp;hl=bs&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="mark" aria-label="TNT GYM">
+      <span style="--h:100%">T</span><span style="--h:72%">N</span><span style="--h:88%">T</span><span class="mark__gap"></span><span style="--h:64%">G</span><span style="--h:94%">Y</span><span style="--h:78%">M</span>
+    </div>
+    <div class="footer__grid">
+      <ul class="footer__col" role="list">
+        <li><a href="#prostor">Prostor</a></li>
+        <li><a href="#oprema">Oprema</a></li>
+      </ul>
+      <ul class="footer__col" role="list">
+        <li><a href="#clanarina">Članarina</a></li>
+        <li><a href="#trener">Trener</a></li>
+      </ul>
+      <ul class="footer__col" role="list">
+        <li><a href="https://www.instagram.com/ismet_hodzicc/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.facebook.com/search/top?q=TNT%20GYM%20Bihac" target="_blank" rel="noopener">Facebook</a></li>
+      </ul>
+      <div class="footer__addr">
+        <p>Jablanska 185, 77000 Bihać</p>
+        <p>Pon–Sub <span data-hours="week">08:00 – 22:00</span> · Ned <span data-hours="sun">09:00 – 21:00</span></p>
+      </div>
+    </div>
+    <div class="footer__last">
+      <p>© 2026 Fitness klub TNT GYM Bihać</p>
+      <a class="btn btn--sm" href="admin.html">Admin panel</a>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+  <script src="js/store.js?v=6"></script>
+  <script src="js/main.js?v=6"></script>
+</body>
+</html>
